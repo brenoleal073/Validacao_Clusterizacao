@@ -1,0 +1,13 @@
+# Ignorar ambiente virtual (MUITO IMPORTANTE)
+venv/
+env/
+
+# Ignorar checkpoints do Jupyter
+.ipynb_checkpoints/
+
+# Ignorar arquivos compilados do Python
+__pycache__/
+*.pyc
+
+# Ignorar configurações locais do VSCode (opcional)
+.vscode/
